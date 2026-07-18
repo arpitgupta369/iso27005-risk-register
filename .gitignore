@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+*.db
+
+# Generated artefacts
+heatmap_inherent.png
+heatmap_residual.png
+risk_report.md
+risks_export.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
